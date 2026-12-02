@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Photo Scout &amp; Editor — Desktop Image Viewer &amp; Metadata Inspector</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      background: linear-gradient(90deg, var(--cyan), var(--emerald));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.75rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: var(--cyan);
+      margin-bottom: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--emerald);
+      margin-bottom: 0.45rem;
+    }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .panel p { color: #cbd5e1; margin-bottom: 0.75rem; font-size: 0.96rem; }
+    .panel p:last-child { margin-bottom: 0; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.38rem;
+      border-radius: 5px;
+      font-size: 0.85em;
+      color: #e2e8f0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">v3.8.5 &bull; Windows &amp; Linux &bull; 100% Local &amp; Offline</div>
+      <h1>AI Photo Scout &amp; Editor</h1>
+      <p class="subtitle">
+        A fast, lightweight desktop image viewer, organizer, and AI generation metadata
+        inspector built for local ComfyUI, Qwen-Image, and Stable Diffusion workflows.
+      </p>
+    </header>
+
+    <h2>Core Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Prompt &amp; Graph Inspector</h3>
+        <p>Automatically extracts resolved positive prompts, negative prompts, models, seeds, steps, and CFG values from ComfyUI PNG workflows, Qwen-Image encoders, and A1111 metadata.</p>
+      </div>
+      <div class="card">
+        <h3>Instant Search (<code>Ctrl+        <p>Indexes folders in the background so you can filter thousands of local renders in real time by prompt keywords, seed, checkpoint, or filename.</p>
+      </div>
+      <div class="card">
+        <h3>Matched A/B Split (<code>Tab</code>)</h3>
+        <p>Compare seeds or upscaled versions side-by-side with an adjustable divider curtain, synchronized pan and zoom, and automatic scale matching across resolutions.</p>
+      </div>
+      <div class="card">
+        <h3>Quick Editing &amp; Erase (<code>C</code> / <code>W</code>)</h3>
+        <p>Includes aspect-locked cropping (1:1, 16:9, 9:16, 4:5, 3:2, 21:9), lossless rotation/flipping, and built-in zero-dependency corner watermark removal.</p>
+      </div>
+      <div class="card">
+        <h3>Curation &amp; Sharing (<code>K</code> / <code>E</code>)</h3>
+        <p>Copy favorites to a Keepers folder with one keystroke, reveal files in Explorer, strip metadata before sharing, or drag thumbnails straight into chat apps.</p>
+      </div>
+      <div class="card">
+        <h3>Portable &amp; Private</h3>
+        <p>Zero telemetry, zero cloud uploads, and no installer bloat. Everything runs locally on your own workstation with live folder auto-watching.</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Pricing, Voluntary Support &amp; Refund Policy</h2>
+      <p>
+        <strong>AI Photo Scout &amp; Editor</strong> is free desktop software for Windows and Linux.
+        All features are included at no cost with no subscriptions or paywalls.
+      </p>
+      <p>
+        Voluntary tips and donations submitted through linked checkout pages help support ongoing
+        development and maintenance. No physical goods are shipped. If you submit a voluntary
+        payment by mistake, contact support within 14 days for a full refund.
+      </p>
+    </div>
+
+    <div class="panel">
+      <h2>Contact &amp; Support</h2>
+      <p>
+        For technical support, bug reports, source code requests, or payment inquiries, email:
+        <strong><a href="mailto:F&lt;/code&gt;)&lt;/h3&gt;">BufordT79@gmail.com&gt;</a></strong>
+      </p>
+    </div>
+
+    <footer>
+      AI Photo Scout &amp; Editor &bull; Desktop Image Utility
+    </footer>
+  </div>
+</body>
+</html>

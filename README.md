@@ -1,6 +1,6 @@
 # AI Photo Scout & Editor
 
-**v3.8.7 • Windows • Zero-Dependency • Under 300 KB**
+**v3.8.7 • Windows • Zero-Dependency • Under 100 KB**
 
 A fast, portable desktop image viewer, batch converter, and ComfyUI metadata inspector. Triage thousands of local AI renders, compare upscales side-by-side, erase corner logos, and isolate exact rolled prompts without cloud uploads or installer bloat.
 
